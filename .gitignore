@@ -1,6 +1,17 @@
 
-.venv/
+# API secrets
 .env
+.env_backup
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit
 .streamlit/secrets.toml
